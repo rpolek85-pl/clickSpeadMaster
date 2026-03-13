@@ -1,0 +1,49 @@
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>clickSpeedMaster</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="menu">
+        <h2>Menu</h2>
+
+        <label for="numberRounds">Liczba rund:</label>
+        <input id="numberRounds" type="number" placeholder="Wpisz liczbę rund" min="1" value=3>
+        <button id="mainButton" onclick="start()">START</button>
+
+        <h2>Najlepszy czas:</h2>
+        <span id="bestTime"></span>
+
+        <h2 id = "scoreboardTitle" style="display:none;">Tablica wyników:</h2>
+        <div id = "scoreboard"></div>
+
+        <h2 id="statisticsTableTitle" style="display:none;">Statystyki:</h2>
+        <div id = "statisticsTable"></div>
+
+
+    </aside>
+
+    <main class="gameWrapper">
+        <div class="topBar">
+            <h1 class="title">Clik Spead Master</h1>
+        </div>
+
+        <div class="gameArea">
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+            <div class="square"></div>
+        </div>
+    </main>
+</div>
+
+    <script src="clickSpeadMaster.js" defer></script>
+</body>
+</html>

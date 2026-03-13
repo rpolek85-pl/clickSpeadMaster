@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: serif;
+}
+
+.layout {
+    display: flex;
+    height: 100vh;
+}
+
+.menu {
+    width: 200px;
+    background: #0B3954;
+    color: white;
+    padding: 20px;
+}
+
+.menu input {
+    width: 100%;
+    padding: 10px 14px;
+    margin-top: 10px;
+    border: 2px solid #0B3954;
+    border-radius: 6px;
+    background: #f5f5f5;
+    font-size: 16px;
+    color: #0B3954;
+    outline: none;
+    transition: 0.2s;
+}
+
+.menu button {
+    width: 100%;
+    padding: 10px 14px;
+    margin-top: 10px;
+    border: 2px solid #0B3954;
+    border-radius: 6px;
+    background: #f5f5f5;
+    font-size: 16px;
+    color: #0B3954;
+    outline: none;
+    transition: 0.2s;
+}
+
+.menu label {
+    font-size: 16px;
+    color: #ffffff;
+    display: block;
+    margin-top: 20px;
+}
+
+.gameArea {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    padding: 40px;
+    background: #e6e6e6;
+}
+
+.gameArea div {
+    background: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    height: 100%;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.gameWrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.topBar {
+    height: 140px;
+    background: #ccc;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    font-size: 20px;
+}
+
+.square.correct {
+    background-color: green;
+}
+
+.square.wrong {
+    background-color: red;
+}
+
+.menu table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+    color: white;
+}
+
+.menu table th {
+    background: #0B3954;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    border-bottom: 3px solid white;
+}
+
+.menu table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #d0d0d0;
+}
+
+.topBar {
+    height: 140px;
+    background: #d9e1e7;
+    color: #0B3954;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    font-size: 24px;
+    font-weight: bold;
+    border-bottom: 3px solid #0B3954;
+}
+
+.title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #0B3954;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+    padding: 20px 0;
+    text-align: center;
+}
